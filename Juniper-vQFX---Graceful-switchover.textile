@@ -1,0 +1,24 @@
+[edit]
+lab@r1# set chassis redundancy graceful-switchover
+
+[edit]
+lab@r1# set chassis redundancy failover on-disk-failure
+
+[edit]
+lab@r1# set chassis redundancy failover on-loss-of-keepalives
+
+[edit]
+lab@r1# set chassis redundancy routing-engine 0 master
+
+[edit]
+lab@r1# set chassis redundancy routing-engine 1 backup
+
+[edit]
+lab@r1# show chassis redundancy
+routing-engine 0 master;
+routing-engine 1 backup;
+failover {
+    on-loss-of-keepalives;
+    on-disk-failure;
+}
+graceful-switchover;
