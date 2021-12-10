@@ -4,3 +4,17 @@ he console credentials for vQFX PFE VM are "root/no". Agree with Alexander.
 2. RE
 The only way how to check that vQFX PFE VM is fully loaded is from CLI of vQFX RE VM (e.g. show chassis fpc). 
 Default credentials for RE VM are those provided by Alexander - "root/Juniper"
+
+
+[초기접속]
+root@W:RE:0% cli
+{master:0}
+root@W.Busan-CSQ127> configure 
+Entering configuration mode
+
+{master:0}[edit]
+root@W.Busan-CSQ127# delete interface
+root@W.Busan-CSQ127# set interfaces em1 unit 0 family inet address 169.254.0.2/24
+root@W.Busan-CSQ127# show | compare
+root@W.Busan-CSQ127# commit check
+root@W.Busan-CSQ127# commit
