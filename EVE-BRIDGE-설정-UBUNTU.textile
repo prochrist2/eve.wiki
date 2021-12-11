@@ -1,0 +1,22 @@
+root@Test_Bed:~# cat /etc/network/interfaces
+# This file describes the network interfaces available on your system
+# and how to activate them. For more information, see interfaces(5).
+
+# The loopback network interface
+#auto lo
+#iface lo inet loopback
+
+# The primary network interface
+iface eth0 inet manual
+auto pnet0
+#iface pnet0 inet dhcp
+iface pnet0 inet static
+    address 172.21.45.185
+    netmask 255.255.255.0
+    gateway 172.21.45.1
+    dns-nameservers 147.6.44.44
+    bridge_ports eth0
+    bridge_stp off
+
+
+systemctl restart networking.service
