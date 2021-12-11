@@ -7,6 +7,8 @@ https://www.eve-ng.net/index.php/documentation/howtos/howto-add-juniper-vqfx/
 3. IOS XR
 https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-xrv/
 
+4. LINUX
+https://www.2cpu.co.kr/PDS/13432?&sfl=wr_subject%7C%7Cwr_content&stx=data&page=1
 
 
 login as: root
@@ -93,3 +95,16 @@ root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# /opt/unetlab/wrappers/unl_w
 
 root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
 root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
+
+root@Test_Bed:/opt/unetlab/addons/qemu# mkdir linux-centos-7
+root@Test_Bed:/opt/unetlab/addons/qemu# cd linux-centos-7/
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# ls -l
+total 3466148
+-rw-r--r-- 1 root root 3549331456 Dec 11 19:36 CentOS-7-x86_64-DVD-1708.iso
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# mv CentOS-7-x86_64-DVD-1708.iso cdrom.iso
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# ls -l
+total 4415492
+-rw-r--r-- 1 root root 4521459712 Dec 11 19:36 cdrom.iso
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# 
