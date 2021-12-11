@@ -1,0 +1,95 @@
+1. NEXUS OS
+https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-nexus-9000v-switch/
+
+2. QFX10008
+https://www.eve-ng.net/index.php/documentation/howtos/howto-add-juniper-vqfx/
+
+3. IOS XR
+https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-xrv/
+
+
+
+login as: root
+password root: 
+Welcome to Ubuntu 16.04.7 LTS (GNU/Linux 4.20.17-eve-ng-ukms+ x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+Last login: Sat Dec 11 17:36:28 2021 from 172.21.45.183
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# ip a s | grep 172.
+    inet 172.21.45.185/24 brd 172.21.45.255 scope global pnet0
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# cd /opt/unetlab/addons/qemu/
+root@Test_Bed:/opt/unetlab/addons/qemu# mkdir nxosv9k-7.0.3.I7.4
+root@Test_Bed:/opt/unetlab/addons/qemu# 
+root@Test_Bed:/opt/unetlab/addons/qemu# 
+root@Test_Bed:/opt/unetlab/addons/qemu# cd nxosv9k-7.0.3.I7.4/
+root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# ls -l
+total 962692
+-rw-r--r-- 1 root root 985792512 Dec 11 19:07 nxosv-final.7.0.3.I7.4.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# mv nxosv-final.7.0.3.I7.4.qcow2 sataa.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# 
+root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# 
+root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# 
+root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# 
+root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# cd ..
+root@Test_Bed:/opt/unetlab/addons/qemu# 
+root@Test_Bed:/opt/unetlab/addons/qemu# 
+root@Test_Bed:/opt/unetlab/addons/qemu# mkdir vqfxre-15d1x53
+root@Test_Bed:/opt/unetlab/addons/qemu# mkdir vqfxpfe-2016      
+root@Test_Bed:/opt/unetlab/addons/qemu# 
+root@Test_Bed:/opt/unetlab/addons/qemu# 
+root@Test_Bed:/opt/unetlab/addons/qemu# cd vqfxre-15d1x53/
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxre-15d1x53# ls -l
+total 467200
+-rw-r--r-- 1 root root 478412800 Dec 11 19:16 qfxre15.1.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxre-15d1x53# mv qfxre15.1.qcow2 hda.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxre-15d1x53# cd ..
+root@Test_Bed:/opt/unetlab/addons/qemu# cd vqfx
+vqfxpfe-2016/   vqfxre-15d1x53/ 
+root@Test_Bed:/opt/unetlab/addons/qemu# cd vqfxpfe-2016/
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# ls -l
+total 1117956
+-rw-r--r-- 1 root root 1144782848 Dec 11 19:16 qfx10008.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# mv qfx10008.qcow2 hda.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# 
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# 
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# 
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# 
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# 
+root@Test_Bed:/opt/unetlab/addons/qemu/vqfxpfe-2016# cd ..
+root@Test_Bed:/opt/unetlab/addons/qemu# ls -l
+total 12
+drwxr-xr-x 2 root root 4096 Dec 11 19:07 nxosv9k-7.0.3.I7.4
+drwxr-xr-x 2 root root 4096 Dec 11 19:17 vqfxpfe-2016
+drwxr-xr-x 2 root root 4096 Dec 11 19:17 vqfxre-15d1x53
+root@Test_Bed:/opt/unetlab/addons/qemu# mkdir xrv-k9-5.2.2
+root@Test_Bed:/opt/unetlab/addons/qemu# cd xrv-k9-5.2.2/
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# ls -l
+total 537412
+-rw-r--r-- 1 root root 550305792 Dec 11 19:19 xr-k9-5.2.2.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# mv xr-k9-5.2.2.qcow2 hda.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# ls -l
+total 537412
+-rw-r--r-- 1 root root 550305792 Dec 11 19:19 hda.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
