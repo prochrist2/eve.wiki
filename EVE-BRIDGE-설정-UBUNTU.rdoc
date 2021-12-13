@@ -15,6 +15,7 @@ root@Test_Bed:~# cat /etc/network/interfaces
 # The primary network interface
 
 iface eth0 inet manual
+
 auto pnet0
 
 #iface pnet0 inet dhcp
