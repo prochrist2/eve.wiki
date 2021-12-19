@@ -1,0 +1,28 @@
+
+login as: root
+password root: 
+Welcome to Ubuntu 16.04.7 LTS (GNU/Linux 4.20.17-eve-ng-ukms+ x86_64)
+
+ * Documentation:  https://help.ubuntu.com
+ * Management:     https://landscape.canonical.com
+ * Support:        https://ubuntu.com/advantage
+Last login: Mon Dec 20 01:11:40 2021
+root@Test_Bed:~# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+root@Test_Bed:~# df -h
+Filesystem                    Size  Used Avail Use% Mounted on
+udev                           32G     0   32G   0% /dev
+tmpfs                         6.3G   15M  6.3G   1% /run
+/dev/mapper/eve--ng--vg-root   41G   14G   26G  35% /
+tmpfs                          32G     0   32G   0% /dev/shm
+tmpfs                         5.0M     0  5.0M   0% /run/lock
+tmpfs                          32G     0   32G   0% /sys/fs/cgroup
+/dev/sda1                     472M  119M  329M  27% /boot
+root@Test_Bed:~# 
+root@Test_Bed:~# 
+root@Test_Bed:~# /opt/unetlab/wrappers/unl_wrapper -a restoredb
+
+root@Test_Bed:~# 
+
+
+df -h 로 HDD 용량 모자라면, VMWARE에서 새 SCSI 드라이브 만들어 HDD 추가
