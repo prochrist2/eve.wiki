@@ -13,6 +13,9 @@ https://www.2cpu.co.kr/PDS/13432?&sfl=wr_subject%7C%7Cwr_content&stx=data&page=1
 5. IOL
 /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
 
+6. dynamips
+https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-dynamips-images-cisco-ios/
+
 login as: root
 password root: 
 Welcome to Ubuntu 16.04.7 LTS (GNU/Linux 4.20.17-eve-ng-ukms+ x86_64)
@@ -121,6 +124,9 @@ root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7#
 ==== IOL ====
 
 
+
+
+
 root@nada:/opt/unetlab/addons/iol/bin# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
 
 root@nada:/opt/unetlab/addons/iol/bin# 
@@ -136,3 +142,121 @@ total 257764
 -rwxr-xr-x 1 root root 159350476 Dec 20 07:55 i86bi_linux_l3-adventerprisek9-ms.154-2.T4.bin
 -rw-r--r-- 1 root root        35 Dec 20 07:55 iourc
 root@nada:/opt/unetlab/addons/iol/bin# 
+
+
+
+==== dynamips ====
+root@nada:/opt/unetlab/addons/dynamips# ls -l
+total 0
+root@nada:/opt/unetlab/addons/dynamips# ls -l
+total 208524
+-rw-r--r-- 1 root root  82053028 Dec 20 09:11 c3745-adventerprisek9-mz.124-25d.image
+-rw-r--r-- 1 root root 131471340 Dec 20 09:11 c7200-adventerprisek9-mz.153-3.XB12.image
+root@nada:/opt/unetlab/addons/dynamips# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+root@nada:/opt/unetlab/addons/dynamips# 
+root@nada:/opt/unetlab/addons/dynamips# dynamips -P 7200 /opt/unetlab/addons/dynamips/c7200-adventerprisek9-mz.153-3.XB12.image
+Cisco Router Simulation Platform (version 0.2.12-amd64/Linux stable)
+Copyright (c) 2005-2011 Christophe Fillot.
+Build date: Nov 25 2016 21:35:03
+
+Local UUID: 3e9f4f8d-dadd-47db-89b8-d67b2db99ba3
+
+IOS image file: /opt/unetlab/addons/dynamips/c7200-adventerprisek9-mz.153-3.XB12.image
+
+CPU0: carved JIT exec zone of 64 Mb into 2048 pages of 32 Kb.
+NVRAM is empty, setting config register to 0x2142
+C7200 instance 'default' (id 0):
+  VM Status  : 0
+  RAM size   : 256 Mb
+
+
+root@nada:/opt/unetlab/addons/dynamips# ls -l
+total 210712
+-rw-r--r-- 1 root root  82053028 Dec 20 09:11 c3745-adventerprisek9-mz.124-25d.image
+-rw-r--r-- 1 root root 131471340 Dec 20 09:11 c7200-adventerprisek9-mz.153-3.XB12.image
+-rwx------ 1 root root   8388608 Dec 20 09:12 c7200_i0_bootflash
+-rw------- 1 root root  67108864 Dec 20 09:12 c7200_i0_disk0
+-rw-r--r-- 1 root root     20892 Dec 20 09:13 c7200_i0_log.txt
+-rwx------ 1 root root    131072 Dec 20 09:12 c7200_i0_nvram
+-rw-r--r-- 1 root root        32 Dec 20 09:12 c7200_i0_rommon_vars
+-rw-r--r-- 1 root root       132 Dec 20 09:13 dynamips_log.txt
+-rw-r--r-- 1 root root    540740 Dec 20 09:12 ilt_2014032722_mips64e
+-rw-r--r-- 1 root root    540740 Dec 20 09:12 ilt_2014032722_mips64j
+-rw-r--r-- 1 root root    562604 Dec 20 09:12 ilt_2014032722_ppc32e
+-rw-r--r-- 1 root root    543616 Dec 20 09:12 ilt_2014032722_ppc32j
+root@nada:/opt/unetlab/addons/dynamips# dynamips -P 3745 /opt/unetlab/addons/dynamips/c3745-adventerprisek9-mz.124-25d.image
+Cisco Router Simulation Platform (version 0.2.12-amd64/Linux stable)
+Copyright (c) 2005-2011 Christophe Fillot.
+Build date: Nov 25 2016 21:35:03
+
+Local UUID: 01a5e196-87c8-43aa-90e8-38423f5cbf30
+
+IOS image file: /opt/unetlab/addons/dynamips/c3745-adventerprisek9-mz.124-25d.image
+
+ILT: loaded table "mips64j" from cache.
+ILT: loaded table "mips64e" from cache.
+ILT: loaded table "ppc32j" from cache.
+ILT: loaded table "ppc32e" from cache.
+CPU0: carved JIT exec zone of 64 Mb into 2048 pages of 32 Kb.
+NVRAM is empty, setting config register to 0x2142
+C3745 instance 'default' (id 0):
+  VM Status  : 0
+  RAM size   : 128 Mb
+  NVRAM size : 304 Kb
+  IOS image  : /opt/unetlab/addons/dynamips/c3745-adventerprisek9-mz.124-25d.image
+
+Loading ELF file '/opt/unetlab/addons/dynamips/c3745-adventerprisek9-mz.124-25d.image'...
+ELF entry point: 0x80008000
+
+
+
+
+Router con0 is now available
+
+
+
+
+
+Press RETURN to get started.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Shutdown in progress...
+Shutdown completed.
+root@nada:/opt/unetlab/addons/dynamips# 
+root@nada:/opt/unetlab/addons/dynamips# 
+root@nada:/opt/unetlab/addons/dynamips# ls -l
+total 210784
+-rw-r--r-- 1 root root  82053028 Dec 20 09:11 c3745-adventerprisek9-mz.124-25d.image
+-rw-r--r-- 1 root root     50169 Dec 20 09:15 c3745_i0_log.txt
+-rwx------ 1 root root   2097152 Dec 20 09:14 c3745_i0_rom
+-rw-r--r-- 1 root root        20 Dec 20 09:14 c3745_i0_rommon_vars
+-rw------- 1 root root  16777216 Dec 20 09:14 c3745_i0_slot0
+-rw------- 1 root root         0 Dec 20 09:14 c3745_i0_slot1
+-rwx------ 1 root root     28672 Dec 20 09:14 c3745_i0_ssa
+-rw-r--r-- 1 root root 131471340 Dec 20 09:11 c7200-adventerprisek9-mz.153-3.XB12.image
+-rwx------ 1 root root   8388608 Dec 20 09:12 c7200_i0_bootflash
+-rw------- 1 root root  67108864 Dec 20 09:12 c7200_i0_disk0
+-rw-r--r-- 1 root root     20892 Dec 20 09:13 c7200_i0_log.txt
+-rwx------ 1 root root    131072 Dec 20 09:12 c7200_i0_nvram
+-rw-r--r-- 1 root root        32 Dec 20 09:12 c7200_i0_rommon_vars
+-rw-r--r-- 1 root root       132 Dec 20 09:15 dynamips_log.txt
+-rw-r--r-- 1 root root    540740 Dec 20 09:12 ilt_2014032722_mips64e
+-rw-r--r-- 1 root root    540740 Dec 20 09:12 ilt_2014032722_mips64j
+-rw-r--r-- 1 root root    562604 Dec 20 09:12 ilt_2014032722_ppc32e
+-rw-r--r-- 1 root root    543616 Dec 20 09:12 ilt_2014032722_ppc32j
+root@nada:/opt/unetlab/addons/dynamips# 
+
+
+빠져나오기 : ctrl + "]", q
