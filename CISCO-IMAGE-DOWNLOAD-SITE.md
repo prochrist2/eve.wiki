@@ -1,1 +1,1 @@
-http://mt.thavinci.za.net/Firmware/Cisco/ios-4500/
+http://mt.thavinci.za.net/Firmware/Cisco/
