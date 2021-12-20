@@ -11,7 +11,7 @@ https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-xrv/
 https://www.2cpu.co.kr/PDS/13432?&sfl=wr_subject%7C%7Cwr_content&stx=data&page=1
 
 5. IOL
-/opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+https://net-study.club/entry/EVENG-Community-v203-Cisco-IOUIOLIOS-on-UNIXIOS-on-Linux-%EC%84%A4%EC%B9%98
 
 6. dynamips
 https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-dynamips-images-cisco-ios/
