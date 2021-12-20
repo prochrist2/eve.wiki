@@ -10,6 +10,8 @@ https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-xrv/
 4. LINUX
 https://www.2cpu.co.kr/PDS/13432?&sfl=wr_subject%7C%7Cwr_content&stx=data&page=1
 
+5. IOL
+/opt/unetlab/wrappers/unl_wrapper -a fixpermissions
 
 login as: root
 password root: 
@@ -108,3 +110,29 @@ total 4415492
 root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
 
 root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# 
+
+
+
+
+
+
+
+
+==== IOL ====
+
+
+root@nada:/opt/unetlab/addons/iol/bin# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+root@nada:/opt/unetlab/addons/iol/bin# 
+root@nada:/opt/unetlab/addons/iol/bin# 
+root@nada:/opt/unetlab/addons/iol/bin# 
+root@nada:/opt/unetlab/addons/iol/bin# python3 ciscolicense.py 
+hostid=007f0101, hostname=nada, ioukey=7f0295
+iou license file (iourc) is created 
+root@nada:/opt/unetlab/addons/iol/bin# ls -l
+total 257764
+-rw-r--r-- 1 root root       686 Dec 20 07:33 ciscolicense.py
+-rwxr-xr-x 1 root root 104588276 Dec 20 07:55 i86bi_linux_l2-adventerprise-ms.high_iron_20170202.bin
+-rwxr-xr-x 1 root root 159350476 Dec 20 07:55 i86bi_linux_l3-adventerprisek9-ms.154-2.T4.bin
+-rw-r--r-- 1 root root        35 Dec 20 07:55 iourc
+root@nada:/opt/unetlab/addons/iol/bin# 
