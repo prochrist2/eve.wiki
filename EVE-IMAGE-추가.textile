@@ -16,6 +16,9 @@ https://net-study.club/entry/EVENG-Community-v203-Cisco-IOUIOLIOS-on-UNIXIOS-on-
 6. dynamips
 https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-dynamips-images-cisco-ios/
 
+7. VIOS
+https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-vios-from-virl/
+
 login as: root
 password root: 
 Welcome to Ubuntu 16.04.7 LTS (GNU/Linux 4.20.17-eve-ng-ukms+ x86_64)
@@ -260,3 +263,39 @@ root@nada:/opt/unetlab/addons/dynamips#
 
 
 빠져나오기 : ctrl + "]", q
+
+
+
+
+==== VIOS ====
+
+root@nada:/opt/unetlab/addons/qemu# cd viosl2-adventerprisek9-m.03.2017/
+root@nada:/opt/unetlab/addons/qemu/viosl2-adventerprisek9-m.03.2017# ls -l
+total 40196
+-rw-r--r-- 1 root root 41157632 Dec 20 10:32 vios_l2-adventerprisek9-m.03.2017.qcow2
+root@nada:/opt/unetlab/addons/qemu/viosl2-adventerprisek9-m.03.2017# mv vios_l2-adventerprisek9-m.03.2017.qcow2 virtioa.qcow2
+root@nada:/opt/unetlab/addons/qemu/viosl2-adventerprisek9-m.03.2017# 
+root@nada:/opt/unetlab/addons/qemu/viosl2-adventerprisek9-m.03.2017# 
+root@nada:/opt/unetlab/addons/qemu/viosl2-adventerprisek9-m.03.2017# cd ~
+root@nada:~# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+root@nada:~# cd /opt/unetlab/addons/qemu/
+
+
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# ls -l
+total 0
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# 
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# 
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# ls -l
+total 130880
+-rw-r--r-- 1 root root 134021120 Dec 20 10:40 vios-adventerprisek9-m.vmdk.SPA.157-3.M3.qcow2
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# 
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# 
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# mv vios-adventerprisek9-m.vmdk.SPA.157-3.M3.qcow2 virtioa.qcow2
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# 
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# ls -l
+total 130880
+-rw-r--r-- 1 root root 134021120 Dec 20 10:40 virtioa.qcow2
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+ 
+root@nada:/opt/unetlab/addons/qemu/vios-adventerprisek9-m.SPA.156-1.T# 
