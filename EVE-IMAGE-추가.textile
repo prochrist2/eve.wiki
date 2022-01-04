@@ -88,21 +88,22 @@ total 12
 drwxr-xr-x 2 root root 4096 Dec 11 19:07 nxosv9k-7.0.3.I7.4
 drwxr-xr-x 2 root root 4096 Dec 11 19:17 vqfxpfe-2016
 drwxr-xr-x 2 root root 4096 Dec 11 19:17 vqfxre-15d1x53
-root@Test_Bed:/opt/unetlab/addons/qemu# mkdir xrv-k9-5.2.2
-root@Test_Bed:/opt/unetlab/addons/qemu# cd xrv-k9-5.2.2/
-root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
-root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# ls -l
-total 537412
--rw-r--r-- 1 root root 550305792 Dec 11 19:19 xr-k9-5.2.2.qcow2
-root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# mv xr-k9-5.2.2.qcow2 hda.qcow2
-root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# ls -l
-total 537412
--rw-r--r-- 1 root root 550305792 Dec 11 19:19 hda.qcow2
-root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+=== IOS XR 6.1.2 ===
+
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-6.1.2# ls -l
+total 418544
+-rw-r--r-- 1 root root 428588544 Jan  5 01:53 iosxrv-k9-demo-6.1.3.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-6.1.2# mv iosxrv-k9-demo-6.1.3.qcow2 hda.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-6.1.2# 
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-6.1.2# 
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-6.1.2# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-6.1.2# 
 
 
-root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
-root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
+
+
 
 
 ==== linux Centos7 ====
