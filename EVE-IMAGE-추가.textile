@@ -104,19 +104,29 @@ root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# /opt/unetlab/wrappers/unl_w
 root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
 root@Test_Bed:/opt/unetlab/addons/qemu/xrv-k9-5.2.2# 
 
-root@Test_Bed:/opt/unetlab/addons/qemu# mkdir linux-centos-7
-root@Test_Bed:/opt/unetlab/addons/qemu# cd linux-centos-7/
-root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# ls -l
-total 3466148
--rw-r--r-- 1 root root 3549331456 Dec 11 19:36 CentOS-7-x86_64-DVD-1708.iso
-root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# mv CentOS-7-x86_64-DVD-1708.iso cdrom.iso
-root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# ls -l
-total 4415492
--rw-r--r-- 1 root root 4521459712 Dec 11 19:36 cdrom.iso
-root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
+
+==== linux Centos7 ====
 
 root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# 
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# ls -l
+total 4415492
+-rw-r--r-- 1 root root 4521459712 Jan  4 21:48 CentOS-7-x86_64-DVD-1708.iso
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# 
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# 
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# /opt/qemu/bin/qemu-img create -f qcow2 hda.qcow2 40G
+Formatting 'hda.qcow2', fmt=qcow2 size=42949672960 encryption=off cluster_size=65536 lazy_refcounts=off refcount_bits=16
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# ls -l
+total 4415688
+-rw-r--r-- 1 root root 4521459712 Jan  4 21:48 CentOS-7-x86_64-DVD-1708.iso
+-rw-r--r-- 1 root root     197632 Jan  4 21:52 hda.qcow2
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# mc CentOS-7-x86_64-DVD-1708.iso cdrom.iso
+-bash: mc: command not found
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# mv CentOS-7-x86_64-DVD-1708.iso cdrom.iso
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# 
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# 
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7#  /opt/unetlab/wrappers/unl_wrapper -a fixpermissions
 
+root@Test_Bed:/opt/unetlab/addons/qemu/linux-centos-7# 
 
 
 
