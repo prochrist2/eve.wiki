@@ -1,0 +1,11 @@
+(initramfs): exit
+Take note of the path of the file system from the above image and shown below. Your root file system name will probably be different,
+so use the information displayed on your system, which is used in the next command.
+
+Example: The root filesystem on /dev/mapper/ubuntu-eve-ng?vg-root requires a manual fsck. Use the fsck command with the file system path determined above. This is
+in the following format.
+
+fsck /dev/mapper/ubuntu-eve-ng--vg-root -y
+Finally enter the reboot command at the (initramfs) command prompt.
+
+reboot
