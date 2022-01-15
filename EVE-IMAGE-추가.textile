@@ -56,6 +56,11 @@ root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4#
 root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# 
 root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# 
 root@Test_Bed:/opt/unetlab/addons/qemu/nxosv9k-7.0.3.I7.4# cd ..
+
+
+
+=== QFX 10008 ===
+
 root@Test_Bed:/opt/unetlab/addons/qemu# 
 root@Test_Bed:/opt/unetlab/addons/qemu# 
 root@Test_Bed:/opt/unetlab/addons/qemu# mkdir vqfxre-15d1x53
