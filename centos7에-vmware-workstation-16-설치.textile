@@ -1,0 +1,22 @@
+yum update -y
+
+wget https://download3.vmware.com/software/wkst/file/VMware-Workstation-Full-16.1.0-17198959.x86_64.bundle
+
+chmod a+x VMware-Workstation-Full-16.1.0-17198959.x86_64.bundle
+
+./VMware-Workstation-Full-16.1.0-17198959.x86_64.bundle
+
+yum groupinstall "Development tools" -y	
+
+rpm -qa | grep kernel-headers 
+
+yum install kernel-headers -y
+
+yum install kernel-devel -y
+
+sync;reboot
+
+vmware
+
+라이센스 Key
+ZF3R0-FHED2-M80TY-8QYGC-NPKYF
