@@ -18,7 +18,7 @@ yum install kernel-devel -y
 
 sync;reboot
 
-vmware
+
 
 라이센스 Key
 ZF3R0-FHED2-M80TY-8QYGC-NPKYF
