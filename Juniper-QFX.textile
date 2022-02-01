@@ -18,3 +18,10 @@ root@W.Busan-CSQ127# set interfaces em1 unit 0 family inet address 169.254.0.2/2
 root@W.Busan-CSQ127# show | compare
 root@W.Busan-CSQ127# commit check
 root@W.Busan-CSQ127# commit
+
+
+
+[download site]
+https://networkrare.com/free-download-junos-juniper-image-for-gns3-eve-ng-vmware-and-virtual-box/
+
+https://support.juniper.net/support/downloads/?p=vqfxeval#sw
