@@ -1,0 +1,38 @@
+https://net-study.club/entry/EVENG-Community-v203-Cisco-IOUIOLIOS-on-UNIXIOS-on-Linux-%EC%84%A4%EC%B9%98
+
+
+
+root@Test_Bed:/opt/unetlab/addons/iol/bin# 
+root@Test_Bed:/opt/unetlab/addons/iol/bin# hostnamectl set-hostname SOJG_CENTRAL
+root@Test_Bed:/opt/unetlab/addons/iol/bin# 
+root@Test_Bed:/opt/unetlab/addons/iol/bin# 
+root@Test_Bed:/opt/unetlab/addons/iol/bin# su - 
+root@SOJG_CENTRAL:~# 
+root@SOJG_CENTRAL:~# 
+root@SOJG_CENTRAL:~# 
+root@SOJG_CENTRAL:~# cd /opt/unetlab/addons/iol/bin/
+root@SOJG_CENTRAL:/opt/unetlab/addons/iol/bin# ls -ltr
+total 257768
+-rwxr-xr-x 1 root root 104588276 Dec 22 12:13 i86bi_linux_l2-adventerprise-ms.high_iron_20170202.bin
+-rw-r--r-- 1 root root       686 Dec 22 12:13 ciscolicense.py
+-rwxr-xr-x 1 root root 159350476 Dec 22 12:13 i86bi_linux_l3-adventerprisek9-ms.154-2.T4.bin
+-rw-r--r-- 1 root root        39 Dec 22 12:16 iourc
+root@SOJG_CENTRAL:/opt/unetlab/addons/iol/bin# rm -rf iourc
+root@SOJG_CENTRAL:/opt/unetlab/addons/iol/bin# ls -ltr
+total 257764
+-rwxr-xr-x 1 root root 104588276 Dec 22 12:13 i86bi_linux_l2-adventerprise-ms.high_iron_20170202.bin
+-rw-r--r-- 1 root root       686 Dec 22 12:13 ciscolicense.py
+-rwxr-xr-x 1 root root 159350476 Dec 22 12:13 i86bi_linux_l3-adventerprisek9-ms.154-2.T4.bin
+root@SOJG_CENTRAL:/opt/unetlab/addons/iol/bin# python3 ciscolicense.py 
+hostid=00000000, hostname=SOJG_CENTRAL, ioukey=39b
+iou license file (iourc) is created 
+root@SOJG_CENTRAL:/opt/unetlab/addons/iol/bin# ls -ltr
+total 257768
+-rwxr-xr-x 1 root root 104588276 Dec 22 12:13 i86bi_linux_l2-adventerprise-ms.high_iron_20170202.bin
+-rw-r--r-- 1 root root       686 Dec 22 12:13 ciscolicense.py
+-rwxr-xr-x 1 root root 159350476 Dec 22 12:13 i86bi_linux_l3-adventerprisek9-ms.154-2.T4.bin
+-rw-r--r-- 1 root root        43 Feb 15 23:18 iourc
+root@SOJG_CENTRAL:/opt/unetlab/addons/iol/bin# cat iourc
+[license]
+SOJG_CENTRAL = de1a039c2ba58955;
+root@SOJG_CENTRAL:/opt/unetlab/addons/iol/bin# 
