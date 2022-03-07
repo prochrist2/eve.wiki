@@ -2,5 +2,7 @@
 
 "C:\Program Files\VanDyke Software\SecureCRT\SecureCRT.exe" /T %1
 
+"C:\Program Files (x86)\teraterm\ttermpro.exe" /T %1
+
 
 https://itblog-kr.tistory.com/10
