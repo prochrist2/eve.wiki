@@ -1,0 +1,15 @@
+cat /etc/sysconfig/network-scripts/ifcfg-eth0
+TYPE=Ethernet
+BROWSER_ONLY=no
+BOOTPROTO=none
+DEFROUTE=yes
+IPV4_FAILURE_FATAL=no
+IPV6INIT=yes
+IPV6_FAILURE_FATAL=no
+IPV6_ADDR_GEN_MODE=stable-privacy
+IPV6ADDR=2001:e60:e650:5104:10:59:141:1/125
+NAME=eth0
+DEVICE=eth0
+ONBOOT=yes
+#IPV6_AUTOCONF=yes
+#IPV6_DEFROUTE=yes
