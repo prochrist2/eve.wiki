@@ -14,3 +14,7 @@ ONBOOT=yes
 #IPV6_AUTOCONF=yes
 #IPV6_DEFROUTE=yes
 #IPV6_ADDR_GEN_MODE=stable-privacy
+
+
+Default GW 설정
+ip -6 route add ::/0 via 2001:e60:cb10::99 dev eth0           ## 2001:e60:cb10::99 는 스위치 ipv6
