@@ -1,3 +1,37 @@
+
+[root@sb-5GDNS-01 network-scripts]# cat ifcfg-bond0
+DEVICE=bond0
+BOOTPROTO=none
+ONBOOT=yes
+
+NM_CONTROLLED=no
+
+IPADDR=110.70.36.1
+NETMASK=255.255.255.128
+GATEWAY=110.70.36.126
+
+IPV6INIT=yes
+IPV6ADDR=2001:e60:e650:53:110:70:36:1/121
+IPV6_DEFAULTGW=2001:e60:e650:53:110:70:36:7e
+
+BONDING_OPTS="mode=1 miimon=100"
+
+==============================================
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 cat /etc/sysconfig/network-scripts/ifcfg-eth0
 TYPE=Ethernet
 BROWSER_ONLY=no
