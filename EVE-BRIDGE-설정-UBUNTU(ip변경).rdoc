@@ -30,3 +30,26 @@ iface pnet0 inet static
 
 
 systemctl restart networking.service
+
+
+
+
+
+root@ubuntu:~# vi /etc/network/interfaces
+# This file describes the network interfaces available on your system
+# and how to activate them. For more information, see interfaces(5).
+
+source /etc/network/interfaces.d/*
+
+# The loopback network interface
+#auto lo
+#iface lo inet loopback
+
+# The primary network interface
+auto ens33
+iface ens33 inet6 static
+        pre-up modprobe ipv6
+        address 2001::168:126:63:1
+        netmask 121
+        gateway 2001::168:126:63:11
+        dns-nameservers 2001::168:126:63:1
