@@ -1,3 +1,18 @@
+1. hostname 설정
+[root@localhost:Active:Standalone] config # 
+[root@localhost:Active:Standalone] config # tmsh
+root@(localhost)(cfg-sync Standalone)(Active)(/Common)(tmos)# modify /sys global-settings hostname l4-1.com
+root@(l4-1)(cfg-sync Standalone)(Active)(/Common)(tmos)# save sys config 
+Saving running configuration...
+  /config/bigip.conf
+  /config/bigip_base.conf
+  /config/bigip_user.conf
+Saving Ethernet mapping...done
+root@(l4-1)(cfg-sync Standalone)(Active)(/Common)(tmos)# 
+root@(l4-1)(cfg-sync Standalone)(Active)(/Common)(tmos)# 
+
+
+2. mgmt ip 설정
 [root@localhost:Active:Standalone] config # tmsh
 root@(localhost)(cfg-sync Standalone)(Active)(/Common)(tmos)# list /sys management-ip
 sys management-ip 172.29.152.203/24 {
@@ -35,7 +50,7 @@ create management-ip 172.29.152.204/24 {
 "/var/system/tmp/tmsh/828S0w/data" 4L, 85C                    1,1           All
 
 
-
+3. config 저장
 
 [root@localhost:Active:Standalone] config # tmsh save sys config
 Saving running configuration...
