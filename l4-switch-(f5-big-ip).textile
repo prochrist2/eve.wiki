@@ -1,3 +1,10 @@
+[root@localhost:Active:Standalone] config # tmsh
+root@(localhost)(cfg-sync Standalone)(Active)(/Common)(tmos)# list /sys management-ip
+sys management-ip 172.29.152.203/24 {
+    description mgmt
+}
+root@(localhost)(cfg-sync Standalone)(Active)(/Common)(tmos)# 
+
 modify /sys global-settings mgmt-dhcp disable
 
 root@(localhost)(cfg-sync Standalone)(Active)(/Common)(tmos)# edit /sys management-ip 172.29.152.204/24
