@@ -70,3 +70,5 @@ Saving Ethernet mapping...done
 https://support.f5.com/csp/article/K14235246
 
 https://support.f5.com/csp/article/K48087397
+
+https://cmdref.net/hardware/bigip/index.html
