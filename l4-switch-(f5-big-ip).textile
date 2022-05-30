@@ -1,0 +1,39 @@
+modify /sys global-settings mgmt-dhcp disable
+
+root@(localhost)(cfg-sync Standalone)(Active)(/Common)(tmos)# edit /sys management-ip 172.29.152.204/24
+
+create management-ip 172.29.152.204/24 {
+    app-service none
+    description none
+}
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+~
+"/var/system/tmp/tmsh/828S0w/data" 4L, 85C                    1,1           All
+
+
+
+
+[root@localhost:Active:Standalone] config # tmsh save sys config
+Saving running configuration...
+  /config/bigip.conf
+  /config/bigip_base.conf
+  /config/bigip_user.conf
+Saving Ethernet mapping...done
+[root@localhost:Active:Standalone] config # 
