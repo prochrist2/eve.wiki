@@ -1,3 +1,8 @@
+Default https username is admin with password admin
+
+Default cli username is root with password default
+
+
 1. hostname 설정
 [root@localhost:Active:Standalone] config # 
 [root@localhost:Active:Standalone] config # tmsh
