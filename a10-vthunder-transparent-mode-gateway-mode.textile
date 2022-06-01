@@ -1,0 +1,15 @@
+LAB-5gnat-01>show ip
+System is running in Transparent Mode
+IP address:                  0.0.0.0 0.0.0.0 
+IP Gateway address:          0.0.0.0 
+SMTP Server address:         Not configured
+LAB-5gnat-01>
+
+ip, ipv6 전부 삭제 하면 gateway mode로 변경됨
+
+
+LAB-5gnat-01#show ip
+System is running in Gateway Mode
+LAB-5gnat-01#show ipv6
+System is running in Gateway Mode
+LAB-5gnat-01#
