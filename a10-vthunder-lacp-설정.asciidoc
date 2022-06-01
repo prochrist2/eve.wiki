@@ -1,11 +1,15 @@
 configure
+
 system promiscuous-mode
+
 end
 write memory
 reload > yes
 
-  configure terminal 
+ configure terminal 
+
   vlan 111
+
   untagged ethernet 2
   exit
   interface ethernet 2
