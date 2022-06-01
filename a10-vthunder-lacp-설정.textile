@@ -4,18 +4,34 @@ end
 write memory
 reload > yes
 
-configure terminal 
-vlan 111
-untagged ethernet 2
-exit
-interface ethernet 2
-name sbec01psn-02-Eth1/1 
-load-interval 5 
-trunk-group 111 lacp 
-enable
-end
+  configure terminal 
+  vlan 111
+  untagged ethernet 2
+  exit
+  interface ethernet 2
+  name sbec01psn-02-Eth1/1
+  load-interval 5
+  trunk-group 111 lacp
+  enable
+  end
 
-==============
+
+
+  configure terminal 
+  vlan 121
+  untagged ethernet 4
+  exit
+  interface ethernet 4
+  name sbec01nsn-02-Eth1/1
+  load-interval 5
+  trunk-group 121 lacp
+  enable
+  end
+
+
+  show interfaces brief 
+
+================================================================================
 
 LAB-5gnat-01#configure 
 LAB-5gnat-01(config)#system promiscuous-mode 
