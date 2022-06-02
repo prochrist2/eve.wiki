@@ -1,0 +1,15 @@
+1. 접속 확인
+Open cmd prompt
+Locate ‘plink.exe’
+C:\Program Files\EVE-NG>plink.exe [root@192.168.1.111](mailto:root@192.168.1.111)
+Press ‘Y’ when prompt
+user: root, password: eve
+
+
+2. wireshark_wrapper.bat 파일 
+C:\Program Files\EVE-NG\wireshark_wrapper.bat 파일을 메모장(관리자 권한)으로 연다.
+
+PASSWORD 부분을 본인이 EVE-NG 가상 머신에 설정했던 값으로 바꿔 준다.
+
+SET USERNAME 
+SET PASSWORD
