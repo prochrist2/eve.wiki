@@ -1,0 +1,25 @@
+lsmod | grep bonding
+
+vi /etc/modules
+
+sync;reboot
+
+lsmod | grep bonding
+
+root@busan-virtual-machine:~# cat /etc/netplan/01-network-manager-all.yaml 
+# Let NetworkManager manage all devices on this system
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens38:
+      dhcp4: false
+    ens39:
+      dhcp4: false
+  bonds:
+      bond0:
+        dhcp4: true
+        interfaces: [ens38, ens39]
+        parameters:
+          mode: balance-rr
+          mii-monitor-interval: 1
