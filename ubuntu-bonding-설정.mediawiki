@@ -1,3 +1,15 @@
+[현재]
+
+root@busan-virtual-machine:~# cat /etc/netplan/01-network-manager-all.yaml 
+# Let NetworkManager manage all devices on this system
+network:
+  version: 2
+  renderer: NetworkManager
+
+
+[변경]
+
+
 lsmod | grep bonding
 
 vi /etc/modules
