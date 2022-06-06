@@ -56,7 +56,7 @@ network:
       dhcp6: false
   bonds:
       bond1:
-        dhcp4: true
+        dhcp4: false
         dhcp6: false
         interfaces: [ens4, ens5]
         accept-ra: no
