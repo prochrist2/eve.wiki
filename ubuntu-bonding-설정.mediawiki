@@ -35,3 +35,7 @@ network:
         parameters:
           mode: balance-rr
           mii-monitor-interval: 1
+
+
+
+netplan apply
