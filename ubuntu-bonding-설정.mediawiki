@@ -39,3 +39,33 @@ network:
 
 
 netplan apply
+
+
+
+
+# Let NetworkManager manage all devices on this system
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens4:
+      dhcp4: false
+      dhcp6: false
+    ens5:
+      dhcp4: false
+      dhcp6: false
+  bonds:
+      bond1:
+        dhcp4: true
+        dhcp6: false
+        interfaces: [ens4, ens5]
+        accept-ra: no
+        addresses:
+          - 10.59.150.36/29
+          - 20001:e60:e650:5104:10:59:150:24/125
+        gateway4: 10.59.150.1
+        gateway6: 2001:e60:e650:5104:10:59:150:1
+        parameters:
+          mode: balance-rr
+          mii-monitor-interval: 1
+
