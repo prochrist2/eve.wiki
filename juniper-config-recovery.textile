@@ -1,0 +1,7 @@
+1. load override filename
+파일명으로 원복
+run file show  ?
+
+
+2. rollback  
+commit 시간으로 확인하여 실수 가능
