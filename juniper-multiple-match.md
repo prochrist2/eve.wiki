@@ -1,0 +1,1 @@
+run show configuration | display set | match "DNS|prefix-list"
