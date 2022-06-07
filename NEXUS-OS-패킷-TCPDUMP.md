@@ -1,0 +1,1 @@
+ethanalyzer local interface inband limit-captured-frames 0
