@@ -39,3 +39,5 @@ xdg-mime default eve-ng-integration.desktop x-scheme-handler/docker
 xdg-mime default eni-rdp-wrapper.desktop application/x-rdp
 
 5) sudo chmod +x /usr/bin/dumpcap
+
+6) sed -i.orig 's/"\(telnet\|capture\|docker\)":\(true\|false\),\?//g' "$HOME/.config/google-chrome/Default/Preferences"
