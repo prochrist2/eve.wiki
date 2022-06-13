@@ -1,3 +1,5 @@
+ubuntu 기준 client 설치
+
 sudo add-apt-repository ppa:smartfinn/eve-ng-integration
 sudo apt-get update
 sudo apt-get install eve-ng-integration
@@ -5,7 +7,7 @@ sudo apt-get install eve-ng-integration
 wget -qO- https://raw.githubusercontent.com/SmartFinn/eve-ng-integration/master/install.sh | sh
 
 1. Clone this repo  
-2) 방법 추천
+1),2) 중에 wget 방법 추천
 
 1) git clone https://github.com/SmartFinn/eve-ng-integration.git
 or download and extract the tarball
