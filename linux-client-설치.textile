@@ -1,0 +1,39 @@
+sudo add-apt-repository ppa:smartfinn/eve-ng-integration
+sudo apt-get update
+sudo apt-get install eve-ng-integration
+
+wget -qO- https://raw.githubusercontent.com/SmartFinn/eve-ng-integration/master/install.sh | sh
+
+1. Clone this repo  
+2) 방법 추천
+
+1) git clone https://github.com/SmartFinn/eve-ng-integration.git
+or download and extract the tarball
+
+2) wget -O eve-ng-integration.tar.gz https://github.com/SmartFinn/eve-ng-integration/archive/master.tar.gz
+tar -xzvf eve-ng-integration.tar.gz
+
+2. Run make install as root
+cd eve-ng-integration/eve-ng-integration-master
+sudo make install
+
+
+
+
+Error Couldn't run /usr/bin/dumpcap in child process: Permission denied when starting Wireshark
+Add your user to wireshark group:
+
+1)sudo usermod -a -G wireshark $USER
+
+2) sudo dpkg-reconfigure wireshark-common
+
+3) sudo apt install -y ssh-askpass 
+
+4)
+mkdir -p ~/.local/share/applications/
+xdg-mime default eve-ng-integration.desktop x-scheme-handler/capture
+xdg-mime default eve-ng-integration.desktop x-scheme-handler/telnet
+xdg-mime default eve-ng-integration.desktop x-scheme-handler/docker
+xdg-mime default eni-rdp-wrapper.desktop application/x-rdp
+
+5) sudo chmod +x /usr/bin/dumpcap
