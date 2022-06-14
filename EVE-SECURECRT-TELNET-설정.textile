@@ -1,6 +1,6 @@
 컴퓨터\HKEY_CLASSES_ROOT\telnet\shell\open\command
 
-"C:\Program Files\VanDyke Software\SecureCRT\SecureCRT.exe" /T %1
+"C:\Program Files\VanDyke Software\Clients\SecureCRT.exe" /T %1
 
 "C:\Program Files (x86)\teraterm\ttermpro.exe" /T %1
 
