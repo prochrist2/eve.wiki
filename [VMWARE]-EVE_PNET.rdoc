@@ -1,0 +1,16 @@
+root@localhost:~# ip a s eth0
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq master pnet0 state UP group default qlen 1000
+    link/ether 00:0c:29:01:98:58 brd ff:ff:ff:ff:ff:ff
+root@localhost:~# 
+root@localhost:~# ip a s pnet0
+224: pnet0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 00:0c:29:01:98:58 brd ff:ff:ff:ff:ff:ff
+    inet 172.29.151.250/24 brd 172.29.151.255 scope global pnet0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::20c:29ff:fe01:9858/64 scope link 
+       valid_lft forever preferred_lft forever
+root@localhost:~# 
+
+busn_lab_mgmt_sw# show mac address-table | include 9858
+*   60     000c.2901.9858   dynamic  0         F      F    Eth1/10
+busn_lab_mgmt_sw# 
