@@ -1,0 +1,22 @@
+root@busan-eve:~# ip a s | grep 172
+    inet 172.29.151.154/24 brd 172.29.151.255 scope global pnet0
+
+root@busan-eve:~# ip a s eth5
+7: eth5: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq master pnet0 state UP group default qlen 1000
+    link/ether e4:43:4b:96:ea:d6 brd ff:ff:ff:ff:ff:ff
+    altname eno3
+    altname enp25s0f2
+
+root@busan-eve:~# ip a s pnet0
+22: pnet0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether c6:75:fc:4e:91:e3 brd ff:ff:ff:ff:ff:ff
+    inet 172.29.151.154/24 brd 172.29.151.255 scope global pnet0
+       valid_lft forever preferred_lft forever
+    inet6 fe80::e643:4bff:fe96:ead6/64 scope link 
+       valid_lft forever preferred_lft forever
+root@busan-eve:~# 
+
+
+busn_lab_mgmt_sw# show mac address-table | include 91e3
+*   60     c675.fc4e.91e3   dynamic  0         F      F    Eth1/4
+busn_lab_mgmt_sw# 
