@@ -1,0 +1,11 @@
+1. 메모리: 2048 -> 4096, Ethernet: 3->5
+
+2. promiscuous-mode 변경
+config terminal
+
+system promiscuous-mode 
+end
+write memory
+
+reload
+yes
