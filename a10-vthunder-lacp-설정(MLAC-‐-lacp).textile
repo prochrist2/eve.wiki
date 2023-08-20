@@ -1,3 +1,7 @@
+PSW, NSW에서 VPC를 설정한 상태에서 아래CONFIG를 적용해야 한다. 
+VPC 미 적용 시에는 trunk-group 112 만 설정 한다(lacp 삭제)
+
+
 configure
 
 system promiscuous-mode
